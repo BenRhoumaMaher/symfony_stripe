@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Funnel{% endblock %}
+
+{% block body %}
+    <h1>Edit Funnel</h1>
+
+    {{ include('funnel/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <a href="{{ path('app_funnel_index') }}">back to list</a>
+
+    {{ include('funnel/_delete_form.html.twig') }}
+{% endblock %}

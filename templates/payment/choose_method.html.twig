@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Choose Payment Method</title>
+		<link rel="stylesheet" href="{{ asset('build/app.css') }}">
+	</head>
+	<body>
+		<div class="container">
+			<h1>Choose Payment Method</h1>
+			<p>You are about to purchase:
+				<strong>{{ productName }}</strong>
+				for
+				<strong>${{ amount }}</strong>.</p>
+			<form action="{{ path('app_pay_paypal', {'funnelId': funnelId, 'pageId': pageId}) }}" method="post">
+				<button type="submit" class="btn btn-primary">Pay with PayPal</button>
+			</form>
+			<form action="{{ path('app_pay_stripe', {'funnelId': funnelId, 'pageId': pageId}) }}" method="post">
+				<button type="submit" class="btn btn-success">Pay with Stripe</button>
+			</form>
+			<a href="{{ path('app_funnel_view_page', {'funnelId': funnelId, 'pageId': pageId}) }}" class="btn btn-secondary" style="margin-top: 20px;">Go Back</a>
+		</div>
+	</body>
+</html>

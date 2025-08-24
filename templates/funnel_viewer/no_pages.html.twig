@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>No Pages</title>
+		<link rel="stylesheet" href="{{ asset('build/app.css') }}">
+	</head>
+	<body>
+		<div class="container">
+			<h1>Funnel "{{ funnel.name }}" has no pages yet.</h1>
+			<p>Please add pages to this funnel to view it.</p>
+			<a href="{{ path('app_funnel_show', {'id': funnel.id}) }}" class="btn btn-primary">Go to Funnel Editor</a>
+		</div>
+	</body>
+</html>

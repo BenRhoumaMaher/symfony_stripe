@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Funnel{% endblock %}
+
+{% block body %}
+    <h1>Create new Funnel</h1>
+
+    {{ include('funnel/_form.html.twig') }}
+
+    <a href="{{ path('app_funnel_index') }}">back to list</a>
+{% endblock %}

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Funnel End</title>
+		<link rel="stylesheet" href="{{ asset('build/app.css') }}">
+	</head>
+	<body>
+		<div class="container">
+			<h1>Funnel "{{ funnel.name }}" completed.</h1>
+			<p>Thank you for your engagement!</p>
+			<a href="{{ path('app_funnel_index') }}" class="btn btn-primary">View All Funnels</a>
+		</div>
+	</body>
+</html>

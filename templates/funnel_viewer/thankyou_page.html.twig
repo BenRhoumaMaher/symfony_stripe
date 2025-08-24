@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>{{ page.title }}</title>
+		<link rel="stylesheet" href="{{ asset('build/app.css') }}">
+	</head>
+	<body>
+		<div class="container">
+			<h1>{{ page.title }}</h1>
+			<div>
+				{{ page.content|raw }}
+			</div>
+			<p>Your order is complete. Check your email for product access.</p>
+			<a href="{{ path('app_funnel_view_end', {'funnelId': funnel.id}) }}" class="btn btn-info">Return to Dashboard</a>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>{{ page.title }}</title>
+		<link rel="stylesheet" href="{{ asset('build/app.css') }}">
+	</head>
+	<body>
+		<div class="container">
+			<h1>{{ page.title }}</h1>
+			<div>
+				{{ page.content|raw }}
+			</div>
+			<h2>Upsell Offer:
+				{{ product.name }}
+				- ${{ product.price }}</h2>
+			<p>{{ product.description }}</p>
+			<a href="{{ path('app_payment_process_upsell', {'funnelId': funnel.id, 'pageId': page.id}) }}" class="btn btn-success">Yes, I want this!</a>
+			<a href="{{ path('app_funnel_view_next_page', {'funnelId': funnel.id}) }}" class="btn btn-secondary">No, thank you</a>
+		</div>
+	</body>
+</html>

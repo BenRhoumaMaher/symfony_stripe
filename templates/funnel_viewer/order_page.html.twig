@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>{{ page.title }}</title>
+		<link rel="stylesheet" href="{{ asset('build/app.css') }}">
+	</head>
+	<body>
+		<div class="container">
+			<h1>{{ page.title }}</h1>
+			<div>
+				{{ page.content|raw }}
+			</div>
+			<h2>Product:
+				{{ product.name }}
+				- ${{ product.price }}</h2>
+			<p>{{ product.description }}</p>
+			<h3>Your Information</h3>
+			{{ form_start(form) }}
+			{{ form_row(form.firstName) }}
+			{{ form_row(form.lastName) }}
+			{{ form_row(form.email) }}
+			<button type="submit" class="btn btn-success">Proceed to Payment</button>
+			{{ form_end(form) }}
+		</div>
+	</body>
+</html>
